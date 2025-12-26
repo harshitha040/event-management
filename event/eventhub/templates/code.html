@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EventHub - Book it, Scan it, Enjoy it</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-icon">EH</div>
+      <div>
+        <div class="logo-text-main">EventHub</div>
+        <div class="logo-tagline">Book it · Scan it · Enjoy it</div>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="dropdown" id="helpDropdown">
+        <button class="dropdown-btn">
+          Help Center ▾
+        </button>
+        <div class="dropdown-content">
+          <a href="#">FAQ</a>
+          <a href="#">Contact support</a>
+          <a href="#">Ticket issues</a>
+        </div>
+      </div>
+
+      <div class="auth-links" id="authLinks">
+        <a id="loginLink">Log In</a> /
+        <a id="signupLink">Sign Up</a>
+      </div>
+
+      <div class="user-badge" id="userBadge"></div>
+      <div class="user-popup" id="userPopup">
+        <div id="popupUsername" class="popup-username"></div>
+        <div id="popupEmail" class="popup-email"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- IMAGE SLIDER -->
+  <section class="slider" id="slider">
+    <div class="slide active">
+      <img src="img1.jpg" alt="Event image 1">
+    </div>
+    <div class="slide">
+      <img src="img2.jpg" alt="Event image 2">
+    </div>
+    <div class="slide">
+      <img src="img3.jpg" alt="Event image 3">
+    </div>
+    <button class="slider-arrow left" id="prevSlide">&#10094;</button>
+    <button class="slider-arrow right" id="nextSlide">&#10095;</button>
+  </section>
+
+  <!-- CATEGORY ICONS -->
+  <section class="categories">
+    <div class="cat-card" data-name="Music"><span>Music</span></div>
+    <div class="cat-card" data-name="Nightlife"><span>Nightlife</span></div>
+    <div class="cat-card" data-name="Performing Arts"><span>Performing Arts</span></div>
+    <div class="cat-card" data-name="Holidays"><span>Holidays</span></div>
+    <div class="cat-card" data-name="Dating"><span>Dating</span></div>
+    <div class="cat-card" data-name="Hobbies"><span>Hobbies</span></div>
+    <div class="cat-card" data-name="Business"><span>Business</span></div>
+    <div class="cat-card" data-name="Food &amp; Drink"><span>Food &amp; Drink</span></div>
+  </section>
+</main>
+
+<!-- AUTH POPUP -->
+<div class="overlay" id="overlay">
+  <div class="auth-modal">
+    <button class="close-auth" id="closeAuth">&times;</button>
+
+    <div class="auth-header">
+      <div class="auth-header-title">EventHub</div>
+      <div class="auth-header-tag">Book it · Scan it · Enjoy it</div>
+    </div>
+
+    <div class="auth-tabs">
+      <div class="auth-tab active" id="loginTab">Login</div>
+      <div class="auth-tab" id="signupTab">Sign up</div>
+    </div>
+
+    <!-- LOGIN -->
+    <form id="loginForm" class="active">
+      <label for="loginUsername">Username</label>
+      <input type="text" id="loginUsername" required>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" required>
+
+      <div class="form-row">
+        <span class="link" id="forgotPwd">Forgot password?</span>
+        <span></span>
+      </div>
+
+      <button type="button" class="primary" id="loginBtn">Login</button>
+      <div class="error" id="loginError">Invalid username or password.</div>
+    </form>
+
+    <!-- SIGNUP -->
+    <form id="signupForm">
+      <label for="suUsername">Username</label>
+      <input type="text" id="suUsername" required>
+
+      <label for="suEmail">Email</label>
+      <input type="email" id="suEmail" required>
+
+      <label for="suPhone">Mobile number</label>
+      <input type="tel" id="suPhone" required>
+
+      <label for="suPassword">Password</label>
+      <input type="password" id="suPassword" required>
+
+      <label for="suPassword2">Retype password</label>
+      <input type="password" id="suPassword2" required>
+
+      <button type="button" class="primary" id="signupBtn">Sign up</button>
+      <div class="error" id="signupError">
+        Password must be 8+ chars, include 1 uppercase, 1 number and 1 special (_,@,$),
+        and both passwords must match.
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
